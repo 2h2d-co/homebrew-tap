@@ -1,8 +1,8 @@
 class Cage < Formula
   desc "Load 1Password Environments with age-protected service account tokens"
   homepage "https://github.com/2h2d-co/cage"
-  url "https://github.com/2h2d-co/cage/releases/download/v0.0.13/cage_0.0.13_darwin_arm64.tar.gz"
-  sha256 "b7ae45d2b051fc69c8de9aaaf5c6cb3503d6730d8cdb86090c4c4989a81641a0"
+  url "https://github.com/2h2d-co/cage/releases/download/v0.0.15/cage_0.0.15_darwin_arm64.tar.gz"
+  sha256 "bdf4bedda0987368490c03513a3f97825f966b6b5c8e44602946d4cc56588555"
   license "MIT"
 
   depends_on arch: :arm64
